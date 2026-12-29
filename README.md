@@ -6,5 +6,5 @@
 | *The Enclosure of the Future: Artificial Intelligence, Intellectual Property and the Industrialization of Invention* | Who will own the products of intelligence? ||
 | *The Invisible Workshop: Artificial Intelligence, Distributed Production and the Declining Enforceability of Intellectual Property* | Can independent producers retain their autonomy? ||
 | *The Reciprocal Workshop: A Minimal Protocol and First Pilot for Sovereign Technical Sharing* | How can they cooperate without surrendering it? | The Reciprocal Workshop v0_2.pdf |
-| *Request for Hostile Review: The Reciprocal Workshop (Draft v0.2 + Executable Test Fixture)* | Test the cooperation | Request for Hostile Review_ The Reciprocal Workshop.pdf |
+| *Request for Hostile Review: The Reciprocal Workshop (Draft v0.2 + Executable Test Fixture)* | Protocol to test the cooperation | Request for Hostile Review_ The Reciprocal Workshop.pdf |
 | *Ask First: A Referral Channel for Overlooked Ideas* | How can overlooked intelligence find opportunity? | Ask First a referral channel for overlooked ideas_release.pdf |
